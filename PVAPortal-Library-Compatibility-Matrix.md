@@ -6,9 +6,6 @@
 
 ***
 
-## Notice
-_**This document, including the information contained herein, is the property of Precision Valve & Automation, Inc. and is considered confidential and proprietary information.  It is delivered on the express condition that it not be used, disclosed, or reproduced in whole or in part, for any reason without prior written consent of Precision Valve & Automation, Inc.**_
-
 <br>
 <br>
 
