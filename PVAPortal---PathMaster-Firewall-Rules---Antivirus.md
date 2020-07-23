@@ -17,7 +17,7 @@
 _**Revision History:**_
  * Created 2/5/2016 (TMB)
  * Added Process Names 12/13/17 (TMB)
- * Transition to Github 7/23/20 (TMB)
+ * Migration to Github 7/23/20 (TMB)
 
 <br>
 <br>
