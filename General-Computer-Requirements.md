@@ -16,7 +16,7 @@
 <br>
 
 
-  * [PVAPortal / PathMaster Firewall Rules / Antivirus]()
+  * [PVAPortal / PathMaster Firewall Rules / Antivirus](https://github.com/precisionvalve/Public/wiki/PVAPortal---PathMaster-Firewall-Rules---Antivirus)
   * [PVAPortal Library Compatibility Matrix]()
   * [Software OS Compatibility]()
 
