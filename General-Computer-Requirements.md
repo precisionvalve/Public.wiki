@@ -16,14 +16,14 @@
 <h2 class="MsoNormal" style="text-align: justify">Related</h2>
 
 
-<br><br>
+<br>
 
 
   * [PVAPortal / PathMaster Firewall Rules / Antivirus]()
   * [PVAPortal Library Compatibility Matrix]()
   * [Software OS Compatibility]()
 
-
+<br>
 
 <h2 class="MsoNormal" style="text-align: justify">Required</h2>
 
