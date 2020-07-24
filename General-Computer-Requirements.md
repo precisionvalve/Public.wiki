@@ -8,7 +8,7 @@
 
 
 
-<p class="MsoNormal" style="text-align: justify">9/2/2014 (TMB)</p>
+<p class="MsoNormal" style="text-align: justify">7/24/2020 (TMB)</p>
 
 <h2 class="MsoNormal" style="text-align: justify">Related</h2>
 
@@ -29,7 +29,7 @@
 <ul>
 	<li>Intel&reg; Core i5 processor or equivalent</li>
 	<li>4 Gigabyte of RAM</li>
-	<li>2 Gigabyte free hard drive space</li>
+	<li>32 Gigabyte hard drive (SSD Recommended)</li>
 	<li>(2) Ethernet ports (Intel I350T2 preferred)</li>
 	<li>(1) RS232 serial communications port</li>
 	<li>17&quot; monitor with 1280 x 1024 resolution</li>
@@ -39,7 +39,7 @@
 	<li>Keyboard extension cable, 6&#39;</li>
 	<li>Mouse extention cable, 6&#39;</li>
 	<li>15&#39; monitor cable (Display Port or DVI)</li>
-	<li>CDROM drive</li>
+	<li>Graphics Card Compatible with DirectX 9 or later with WDDM 1.0 driver</li>
 	<li>Windows&reg; 10 LTSB Operating System (64bit).</li>
 </ul>
 
