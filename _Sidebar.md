@@ -1,5 +1,5 @@
   * [Home](https://github.com/precisionvalve/Public/wiki)
-  * [Report Bug / Request Feature](https://forms.gle/ucFQaNqYDor8gQ8A6)
+  * [Report Bug / Request Feature]https://github.com/precisionvalve/Public/wiki/Bug-Report-%7C-Feature-Request)
     *  [PVAPortal / PathMaster](https://forms.gle/ucFQaNqYDor8gQ8A6)
     *  [PLC Systems](https://forms.gle/dMANWeJgGEj7hqfe8)
   * [Computer Requirements](https://github.com/precisionvalve/Public/wiki/General-Computer-Requirements)
