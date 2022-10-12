@@ -8,7 +8,7 @@
 
 <br>
 
-**Rev 2.3**<br>
+**Rev 2.4**<br>
 **TMB**
 
 <br>
@@ -173,6 +173,7 @@
 |                                        | 1.02            | 1.3.0 – Current | 2015    |                                                           |
 |                                        | 1.03            | 1.3.0 – Current | 2015    |                                                           |
 | UniVNC                                 | 1.00            | 1.3.0-Current   | 2015    | Requires UltraVNC Viewer Ver 1.2.4.0                      |
+| ToolChangeTilt                         | 1.00            | 1.3.0-Current   | 2015    |  
 | _PVATerminal                           | 1.03            | 1.0.9 – 1.2.1   | 2013    |                                                           |
 |                                        | 1.04            | 1.0.9 – 1.2.1   | 2013    |                                                           |
 |                                        | 1.05            | 1.3.0 – Current | 2015    |                                                           |
@@ -221,7 +222,7 @@
 | 2.1           | Added Scales Plugin Ver 1.10 Build 051419                               |
 | 2.2           | Added Modbus Module                                                     |
 | 2.3           | Added UniVNC Ver 1.00 Build 072320                                      |
-
+| 2.4           | Added ToolChangeTilt Ver 1.00 Build 102721                              |
 
 <br>
 <br>
