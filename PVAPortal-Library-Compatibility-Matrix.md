@@ -222,7 +222,7 @@
 | 2.1           | Added Scales Plugin Ver 1.10 Build 051419                               |
 | 2.2           | Added Modbus Module                                                     |
 | 2.3           | Added UniVNC Ver 1.00 Build 072320                                      |
-| 2.4           | Added ToolChangeTilt Ver 1.00 Build 102721                              |
+| 2.4           | Added ToolChangeTilt Ver 1.00 Build 102721  (10/12/22)                  |
 
 <br>
 <br>
