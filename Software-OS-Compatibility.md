@@ -34,7 +34,11 @@
 |            |                       |               |              | Build 112612 |              |            | - GalilTools 1.6.0.460 x86 |                                                                                            |
 |            |                       |               |              |              | Ver 1.0.0    |            | - LV 8.5 Runtime x86       |                                                                                            |
 |            |                       |               |              |              | Build 040708 |            | - DMCOCX 4.1               |                                                                                            |
-| PathMaster | Ver 4.5.0             | ** Ver 4.5.0  | ** Ver 4.5.0 |              |              |            | PMInterface                | Install Script Wrapper Ver 2.9 Required                                                    |
+| PathMaster | Ver 4.5.0             |               |              |              |              |            | PMInterface                | Install Script Wrapper Ver 2.9 Required                                                    |
+|            | Build 214             |               |              |              |              |            | Ver 1.06 Build 061518      |                                                                                            |
+|            | Ver 4.5.0             |               |              |              |              |            | PMInterface                | Install Script Wrapper Ver 2.9 Required                                                    |
+|            | Build 213             |               |              |              |              |            | Ver 1.06 Build 061518      |                                                                                            |
+|            | Ver 4.5.0             | ** Ver 4.5.0  | ** Ver 4.5.0 |              |              |            | PMInterface                | Install Script Wrapper Ver 2.9 Required                                                    |
 |            | Build 212             | Build 212     | Build 212    |              |              |            | Ver 1.06 Build 061518      |                                                                                            |
 |            | Ver 4.5.0             | ** Ver 4.5.0  | ** Ver 4.5.0 |              |              |            | PMInterface                | Install Script Wrapper Ver 2.9 Required                                                    |
 |            | Build 211             | Build 211     | Build 211    |              |              |            | Ver 1.06 Build 061518      |                                                                                            |
@@ -121,7 +125,7 @@
 | 3.2       | Updated for PathMaster 4.5 Build 210 7/15/20                     |
 | 3.3       | Updated for PathMaster 4.5 Build 211 10/06/20                     |
 | 3.4       | Updated for PathMaster 4.5 Build 212 11/18/20                     |
-
+| 3.5       | Updated for PathMaster 4.5 Build 213, 214 10/12/22                |
 
 <br>
 <br>
