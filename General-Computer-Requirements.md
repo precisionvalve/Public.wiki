@@ -65,7 +65,7 @@
 
 <h2>Admin Privileges</h2>
 
-<p>It is important that PVA personal have administrator access to systems that are sent to PVA for system configuration.</p>
+<p>It is important that PVA personnel have administrator access to systems that are sent to PVA for system configuration.</p>
 </div>
 
 <div>&nbsp;</div>
