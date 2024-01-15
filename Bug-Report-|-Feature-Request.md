@@ -12,7 +12,7 @@
 
 <br>
 
-# Pathmaster (legacy)
+# PathMaster (legacy)
 
 ***
 [**Bug Report**](https://docs.google.com/forms/d/e/1FAIpQLSd9KMadyCkL53Xp4tby2fzre2mnYzmSAdPPaeQ0S1nBEENfHg/viewform?usp=pp_url&entry.2070260243=PathMaster&entry.1509140985=Bug+Report&entry.1938460358=Bug+-+)
@@ -21,7 +21,7 @@
 
 <br>
 
-# Pathmaster X
+# PathMaster X
 
 ***
 [**Bug Report**](https://docs.google.com/forms/d/e/1FAIpQLSd9KMadyCkL53Xp4tby2fzre2mnYzmSAdPPaeQ0S1nBEENfHg/viewform?usp=pp_url&entry.2070260243=PathMaster+X&entry.1509140985=Bug+Report&entry.1938460358=Bug+-+)
