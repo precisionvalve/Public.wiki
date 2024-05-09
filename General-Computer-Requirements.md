@@ -28,8 +28,8 @@
 
 ### PC
 <ul>
-	<li>Intel&reg; Core i5 processor 12th Gen or equivalent</li>
-	<li>16 Gigabyte of RAM</li>
+	<li>Intel&reg; Core i7 processor 12th Gen or equivalent</li>
+	<li>32 Gigabyte of RAM</li>
 	<li>256 Gigabyte hard drive (SSD Recommended)</li>
 	<li>(2) Ethernet ports (Startech ST1000SPEXD4 preferred)</li>
         <li>(1) RS232 serial communications port</li>
