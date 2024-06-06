@@ -8,7 +8,7 @@
 
 <br>
 
-**Rev 2.5**<br>
+**Rev 2.6**<br>
 **TMB**
 
 <br>
@@ -77,6 +77,7 @@
 |                    | 1.08            | 1.0.9 – 1.2.1   | 2013    |                                                           |
 |                    | 1.09            | 1.3.0 – Current | 2015    |                                                           |
 |                    | 1.1             | 1.3.0 – Current | 2015    | Rinstrum firmware Ver 4.34                                |
+| GramScales         | 1.00            | 1.4.0 – Current | 2015    | Gram Models Z3, K3                                        |
 | RFID               | 1               | 1.3.0 – Current | 2015    |                                                           |
 | PortalMail         | 1               | 1.0.7 – 1.0.8   | 2011    |                                                           |
 |                    | 1.01            | 1.0.9 – 1.2.1   | 2013    |                                                           |
