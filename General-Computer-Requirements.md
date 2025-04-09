@@ -66,7 +66,7 @@ The following versions of Windows can be used for PCs that are dedicated to Offl
 	<li>Vision - Matrox POE CONP2 (Intel I210)</li>
 	<li>Vision (Alternate) - StarTech POE  (Intel I225)</li>
 	<li>Motion / Modbus - StarTech ST2000SPEXI (Intel I350)</li>
-	<li>Motion / Modbus Alternate (Windows 10 Only!) - StarTech ST1000SPEXD4 (RealTek)</li>
+	<li>Motion / Modbus (Alternate) - StarTech ST1000SPEXD4 (RealTek) Windows 10 ONLY!</li>
 </ul>
 
 
