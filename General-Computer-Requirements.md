@@ -93,11 +93,10 @@ The following versions of Windows can be used for PCs that are dedicated to Offl
 #### Mounting
 <p>Requirements for mounting customer supplied monitor with PVA monitor arm.&nbsp;</p>
 
-<ul>
-	<li><strong>Weight:</strong>&nbsp;No more than 9 lbs.</li>
-	<li><strong>VESA Mount:</strong>&nbsp;Must be either 75mm or 100mm hole spacing</li>
-	<li><strong>VESA Mount Surface:</strong>&nbsp;the rear of the monitor must be flat rather than recessed.</li>
-</ul>
+* Weight: No more than 9 lbs.
+* VESA Mount: Must be either 75mm or 100mm hole spacing
+* VESA Mount Surface: The rear of the monitor must be flat rather than recessed.
+
 
 <p>All other mounting methods must be approved by Engineering.</p>
 
