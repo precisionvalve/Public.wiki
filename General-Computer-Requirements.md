@@ -10,15 +10,9 @@
 
 <p class="MsoNormal" style="text-align: justify">Updated: 4/8/2025 (TMB)</p>
 
-<h2 class="MsoNormal" style="text-align: justify">Related</h2>
 
-  * [Firewall Rules / Antivirus](https://github.com/precisionvalve/Public/wiki/PVAPortal---PathMaster-Firewall-Rules---Antivirus)
-  * [PVAPortal Library Compatibility Matrix](https://github.com/precisionvalve/Public/wiki/PVAPortal-Library-Compatibility-Matrix)
-  * [PVAPortal / PathMaster OS Compatibility](https://github.com/precisionvalve/Public/wiki/Software-OS-Compatibility)
 
-<br>
-
-<h2 class="MsoNormal" style="text-align: justify">Required</h2>
+<h2 class="MsoNormal" style="text-align: justify">Requirements</h2>
 
 <p>The following are minimum computer system requirements to effectively operate a PVA Dispensing/Coating System. &nbsp;Systems that do not meet these minimum requirements may not work properly with the Dispensing System software package(s).</p>
 
