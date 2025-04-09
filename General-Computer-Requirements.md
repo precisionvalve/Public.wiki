@@ -30,7 +30,7 @@
 <ul>
 	<li>Intel&reg; Core i7 processor 12th Gen or equivalent</li>
 	<li>32 Gigabyte of RAM</li>
-	<li>512 Gigabyte hard drive (SSD Recommended)</li>
+	<li>512 Gigabyte SSD</li>
 	<li>(2) Ethernet ports
         <li>(1) RS232 serial communications port</li>
         <li>Display Port or HDMI video support</li>
@@ -55,11 +55,10 @@
 </ul>
 
 ### PC - Offline Programming
-The following versions of Windows can be used for PCs that are dedicated to Offline Programming.<br>
+The following versions of Windows can be used for PCs that are dedicated to Offline Programming.
 * Windows LTSC
 * Windows Pro
 * Windows Enterprise
-
 
 
 <h2>IO Cards</h2>
