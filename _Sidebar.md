@@ -5,4 +5,4 @@
   * [Computer Requirements](https://github.com/precisionvalve/Public/wiki/General-Computer-Requirements)
     * [PVAPortal / PathMaster Firewall Rules / Antivirus](https://github.com/precisionvalve/Public/wiki/PVAPortal---PathMaster-Firewall-Rules---Antivirus)
     * [PVAPortal Library Compatibility Matrix](https://github.com/precisionvalve/Public/wiki/PVAPortal-Library-Compatibility-Matrix)
-    * [Software OS Compatibility](https://github.com/precisionvalve/Public/wiki/Software-OS-Compatibility)
+    * [Legacy Software OS Compatibility](https://github.com/precisionvalve/Public/wiki/Software-OS-Compatibility)
