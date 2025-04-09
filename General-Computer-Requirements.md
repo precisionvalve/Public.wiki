@@ -12,10 +12,6 @@
 
 <h2 class="MsoNormal" style="text-align: justify">Related</h2>
 
-
-<br>
-
-
   * [Firewall Rules / Antivirus](https://github.com/precisionvalve/Public/wiki/PVAPortal---PathMaster-Firewall-Rules---Antivirus)
   * [PVAPortal Library Compatibility Matrix](https://github.com/precisionvalve/Public/wiki/PVAPortal-Library-Compatibility-Matrix)
   * [PVAPortal / PathMaster OS Compatibility](https://github.com/precisionvalve/Public/wiki/Software-OS-Compatibility)
