@@ -61,9 +61,9 @@ The following versions of Windows can be used for PCs that are dedicated to Offl
 * Windows Enterprise
 
 
-<h2>IO Cards</h2>
+<h2>Interface Cards</h2>
 
-<p>Additional PC IO interface cards may be required depending on customer specified options (Vision, Bar Code Readers, Heat, Laser, Indicators, etc)</p>
+<p>Additional PC interface cards may be required depending on customer specified options (Vision, Bar Code Readers, Heat, Laser, Indicators, etc)</p>
 
 #### Preferred Serial Cards
 <ul>
