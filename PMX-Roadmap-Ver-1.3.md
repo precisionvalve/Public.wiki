@@ -130,6 +130,7 @@ Click 📁 for more detail
 - SD100
 - Light Curtains
 - SVX
+- Keyence BC Reader (SR-100)
 
 <!---------------------- Triggers ------------------------> 
 <details>
@@ -142,7 +143,7 @@ Click 📁 for more detail
 ---  
 </details>  
 
-- Added Cyclic Trigger Flexibility (Before and After Program)
+- Cyclic Trigger Flexibility (Before and After Program)
 
 <!---------------------- Other Features ------------------------> 
 <details>
