@@ -125,6 +125,8 @@
 ---
 
 # Future Development (Timeline: TBD)  
+<details>
+<summary>Click to expand</summary>
 
 ### Process / Workflow  
 - Shuttle (Single, Dual) – Pneumatic / Servo  
@@ -182,6 +184,7 @@
 - Global / Shared Resource Solution  
 - Revisit Base Units (MM)  
 - Base Galil Firmware  
+</details>  
 
 ---
 
