@@ -68,7 +68,7 @@ Click 📁 for more detail
 
 * Multiple Conveyor Zone (Inlet, Outlet Buffers)
 * Manual Shuttles (Left, Right)
-* Multi Lane Conveyors Lane (Front, Rear, Return)
+* Multi Lane Conveyors Lane (Front/Rear, Return)
 
 
 <!---------------------- Path Tool ------------------------>  
@@ -83,8 +83,8 @@ Click 📁 for more detail
 ---
 </details>  
 
-* Teach Consecutive Point (Lines, Ars) “Poly Teach Mode”.
-* Program Level Geometry Transformations
+* Consecutive Teach Mode
+* Program Rotate / Mirror
 * Program Level Standby Location
 * Multi Select / Edit Surface Reading Tool Height
 
@@ -94,9 +94,13 @@ Click 📁 for more detail
 <summary><h3>📁 Communications</h3></summary>
 
 - Modbus Network Support  
-- Hermes Protocol Support
+- Hermes Protocol Support IPC9852 Ver 1.6
+
+---
 </details>  
 
+- Multiple Watlow Heaters
+- Hermes SMEMA Interface
 
 <!---------------------- Popup Dialogs ------------------------> 
 <details>
@@ -108,20 +112,24 @@ Click 📁 for more detail
 ---
 </details>  
 
+- User Input
 
 <!---------------------- Drivers ------------------------> 
 <details>
-<summary><h3>📁 Drivers</h3></summary>
+<summary><h3>📁 Hardware Support</h3></summary>
 
-- SD100  
+- SD100 Driver 
 - Endurance RTOS  
-- Keyence Barcode Reader (SR-1000)  
-- Light Curtains (Nov 2025)  
-- SVX  
+- Keyence Barcode Reader (SR-1000)  Driver
+- Light Curtains (Nov 2025)  Driver
+- SVX  Driver
 
 ---
 </details>  
 
+- SD100
+- Light Curtains
+- SVX
 
 <!---------------------- Triggers ------------------------> 
 <details>
@@ -134,6 +142,7 @@ Click 📁 for more detail
 ---  
 </details>  
 
+- Added Cyclic Trigger Flexibility (Before and After Program)
 
 <!---------------------- Other Features ------------------------> 
 <details>
@@ -144,6 +153,10 @@ Click 📁 for more detail
 
 ---
 </details>  
+
+- Axis Tuning (Auto, Manual)
+- Auto Axis Limit Detection
+
 
 ---
 
