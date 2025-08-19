@@ -8,38 +8,34 @@
 
 ---
 
-## Vision  
+### Vision  
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
 
 - Image Processing  
   - Brightness, Contrast, Gamma  
   - Color Plane Extraction (RGB, SHV, HSL)  
-  - Pixel Thresholding (Count, Pass/Fail)  
+- Pixel Thresholding (Count, Pass/Fail)  
   - Color Threshold (RGB, SHV, HSL)  
   - Grayscale Threshold  
-  - Lookup Tables  
-
+- Lookup Tables  
 - ROI  
   - Multiple Regions  
-  - Include / Exclude  
-
+  - Include
+  - Exclude  
 - Edge Detection  
   - Straight  
   - Circle  
   - Arc  
-
 - Blob Analysis  
   - Center of Mass Location  
   - Area  
   - Circularity  
-
 - Morphology (with hole fills)  
   - Erode, Dilate  
   - Remove Small Objects  
   - Remove Large Objects  
   - Remove Border Objects  
-
 - Coordinate System / Reference Points  
 - Measurement Tool  
 - Custom Overlays  
@@ -47,11 +43,9 @@
 
 </details>  
 
----
-
-## Process / Workflow  
+### Process / Workflow  
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
 
 - Production UI  
 - Support for Multiple Workspaces  
@@ -62,11 +56,9 @@
 - Loop Structure
 </details>  
 
----
-
-## Path Creation
+### Path Creation
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
   
   - Teach Consecutive Point (Lines, Arcs) “Poly Teach Mode”  
 - Program Level Geometry Transformations  
@@ -75,11 +67,9 @@
 
 </details>  
 
----
-
-## Communications (Comms)  
+### Communications
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
 
 - Modbus Network Support  
 - Hermes Protocol Support  
@@ -89,11 +79,9 @@
 
 </details>  
 
----
-
-## Drivers  
+### Drivers  
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
 
 - SD100  
 - Endurance RTOS  
@@ -103,23 +91,18 @@
 
 </details>  
 
----
-
-## Triggers  
+### Triggers  
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
 
 - Replace Cyclic Trigger with Frequency Trigger  
   - Pre / Post Program  
   - Pre / Post Process  
 </details>  
 
----
-
-
-## Other Planned Features  
+### Other Planned Features  
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
 
 - OEM USB Key  
 - Axis Calibration / Configuration Page  
@@ -129,12 +112,14 @@
 ---
 
 # Future Development
-**Timeline: (TBD)**  
+ 
 
----
+
 
 <details>
-<summary>Click to expand</summary>
+<summary>📁</summary>
+
+**Timeline: (TBD)** 
 
 ### Process / Workflow  
 - Shuttle (Single, Dual) – Pneumatic / Servo  
@@ -196,13 +181,30 @@
 
 ---
 
-## Legal & Confidentiality Notice  
+**Doc History**
 
-This document is based on information available at the time of its publication. While efforts have been made to ensure accuracy, the information herein may not cover all hardware/software variations or contingencies. Features described may not be present in all systems.  
+<details>
+<summary>📁</summary>
 
-**Precision Valve and Automation, Inc.** assumes no responsibility for the accuracy or completeness of this information. No warranties of merchantability or fitness for a particular purpose shall apply.  
+# Revision History  
 
-This roadmap is confidential and proprietary. Reproduction, disclosure, or use without prior written consent of **Precision Valve and Automation, Inc.** is prohibited.  
+| 📑 Revision | 📅 Date       | 📝 Change Description |
+|-------------|---------------|------------------------|
+| Rev A       | 1/24/25 (TMB) | - Original Document |
+| Rev B       | 1/30/25 (TMB) | - Added: Generic Pump Driver to Future Dev. |
+| Rev C       | 2/28/25 (TMB) | - Added: FC100-FCR Driver |
+| Rev D       | 5/16/25 (TMB) | - Added: CFX, OPC <br> - Changed: Future Dev date to strictly TBD rather than Q2 2026 |
+| Rev E       | 5/27/25 (TMB) | - Updates: Decisions from 5/23 PMX Planning meeting (Pending final approval) |
+| Rev F       | 6/2/25 (TMB)  | - Added: Global / Shared Resource Solution <br> - Added: Freq Trigger <br> - Added: Dispense Line Parameters (Z Retract, Backtrack) <br> - Added: Base Units <br> - Added: Galil Base Firmware |
+| Rev G       | 6/10/25 (TMB) | - Removed: Loop Structure (Editor, Process) <br> - Added: Axis Calibration Page <br> - Added: Multi Select / Edit Surface Reading Tool Height |
+| Rev H       | 8/4/25 (TMB)  | - Added: Keyence Bar Code Driver (SR-1000) <br> - Added: Light Curtains <br> - Added: Confirm SVX driver (Removed Low Priority) <br> - Added: Vision Custom Overlays <br> - Added: Vision Resulting Image Logging |
+| Rev I       | 8/6/25 (TMB)  | - Updated: Future Dev Tool Changer to End Q1 2026 from low priority (Project: Lincoln) <br> - Updated: Future Dev Stepper Tilt to End Q1 2026 from low priority (Project: Lincoln) |
+| Rev J       | 8/11/25 (TMB) | - Added: Generic Bar Code Reader |
+| Rev K       | 8/19/25 (TMB) | - Updated Format for Wiki |
 
-**© August 2025 – Precision Valve and Automation, Inc. All Rights Reserved.**  
-Rev J – 8/11/2025  
+
+
+</details>  
+
+
+
