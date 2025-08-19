@@ -6,11 +6,12 @@
 **Version 1.3.0.0**  
 **Timeline: End Q4 2025**  
 
+Click 📁 for more detail
+
 ---
 
-### Vision  
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Vision Inspection Tools</h3></summary>
 
 - Image Processing  
   - Brightness, Contrast, Gamma  
@@ -41,26 +42,43 @@
 - Custom Overlays  
 - Log Resulting Image  
 
-</details>  
+---
+</details>
 
-### Process / Workflow  
+- Inspect for Absence or Presence of material
+
+
 <details>
-<summary>📁</summary>
+<summary><h3>📁Process Elements</h3></summary>
 
-- Production UI  
+- Production UI (Support with Multi View Dialog)
 - Support for Multiple Workspaces  
 - Support for Multiple Workflows  
 - Multi-Zone Capability  
 - Shuttle (Manual)  
-  - Single / Dual / Dual Lane  
+  - Single
+  - Dual
+- Dual Lane Conv  
 - Loop Structure
+
+---
 </details>  
 
-### Path Creation
+* Multiple Conveyor Zone (Inlet, Outlet Buffers)
+* Manual Shuttles (Left, Right)
+* Multi Lane Conveyors Lane (Front, Rear, Return)
+
+### Path Tools
+* Teach Consecutive Point (Lines, Ars) “Poly Teach Mode”.
+* Program Level Geometry Transformations
+* Program Level Standby Location
+* Multi Select / Edit Surface Reading Tool Height
+
+
 <details>
 <summary>📁</summary>
   
-  - Teach Consecutive Point (Lines, Arcs) “Poly Teach Mode”  
+- Teach Consecutive Point (Lines, Arcs) “Poly Teach Mode”  
 - Program Level Geometry Transformations  
 - Program Level Standby Location  
 - Multi Select / Edit Surface Reading Tool Height  
@@ -72,11 +90,16 @@
 <summary>📁</summary>
 
 - Modbus Network Support  
-- Hermes Protocol Support  
-- Popup Dialogs  
+- Hermes Protocol Support
+</details>  
+
+
+### Popup Dialogs
+<details>
+<summary>📁</summary>
+
   - User Input  
   - Interim Custom Popup Dialogs for Production UI  
-
 </details>  
 
 ### Drivers  
