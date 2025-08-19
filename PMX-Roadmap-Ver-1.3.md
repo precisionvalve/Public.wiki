@@ -4,7 +4,7 @@
 
 # PathMaster X Roadmap  
 **Version 1.3.0.0**  
-**Timeline: End Q4 2025**  
+**Timeline: End Q1 2026**  
 
 Click 📁 for more detail
 
