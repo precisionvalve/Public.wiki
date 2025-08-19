@@ -10,8 +10,9 @@ Click 📁 for more detail
 
 ---
 
+<!---------------------- Vision Inspections Tool ------------------------>  
 <details>
-<summary><h3>📁 Vision Inspection Tools</h3></summary>
+<summary><h3>📁 Vision Inspection Tools</h3></summary
 
 - Image Processing  
   - Brightness, Contrast, Gamma  
@@ -48,6 +49,7 @@ Click 📁 for more detail
 - Inspect for Absence or Presence of material
 
 
+<!---------------------- Process Elements ------------------------>  
 <details>
 <summary><h3>📁Process Elements</h3></summary>
 
@@ -68,43 +70,48 @@ Click 📁 for more detail
 * Manual Shuttles (Left, Right)
 * Multi Lane Conveyors Lane (Front, Rear, Return)
 
-### Path Tools
-* Teach Consecutive Point (Lines, Ars) “Poly Teach Mode”.
-* Program Level Geometry Transformations
-* Program Level Standby Location
-* Multi Select / Edit Surface Reading Tool Height
 
-
+<!---------------------- Path Tool ------------------------>  
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Path Tools</h3></summary>
   
 - Teach Consecutive Point (Lines, Arcs) “Poly Teach Mode”  
 - Program Level Geometry Transformations  
 - Program Level Standby Location  
 - Multi Select / Edit Surface Reading Tool Height  
 
+---
 </details>  
 
-### Communications
+* Teach Consecutive Point (Lines, Ars) “Poly Teach Mode”.
+* Program Level Geometry Transformations
+* Program Level Standby Location
+* Multi Select / Edit Surface Reading Tool Height
+
+
+<!---------------------- Communications ------------------------>  
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Communications</h3></summary>
 
 - Modbus Network Support  
 - Hermes Protocol Support
 </details>  
 
 
-### Popup Dialogs
+<!---------------------- Popup Dialogs ------------------------> 
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Popup Dialogs</h3></summary>
 
   - User Input  
-  - Interim Custom Popup Dialogs for Production UI  
+  - Interim Custom Popup Dialogs for Production UI
+
+---
 </details>  
 
-### Drivers  
+
+<!---------------------- Drivers ------------------------> 
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Drivers</h3></summary>
 
 - SD100  
 - Endurance RTOS  
@@ -112,24 +119,30 @@ Click 📁 for more detail
 - Light Curtains (Nov 2025)  
 - SVX  
 
+---
 </details>  
 
-### Triggers  
+
+<!---------------------- Triggers ------------------------> 
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Triggers</h3></summary>
 
 - Replace Cyclic Trigger with Frequency Trigger  
   - Pre / Post Program  
-  - Pre / Post Process  
+  - Pre / Post Process
+
+---  
 </details>  
 
-### Other Planned Features  
+
+<!---------------------- Other Features ------------------------> 
 <details>
-<summary>📁</summary>
+<summary><h3>📁 Other Features</h3></summary>
 
 - OEM USB Key  
 - Axis Calibration / Configuration Page  
 
+---
 </details>  
 
 ---
