@@ -1,5 +1,9 @@
+
+<img width="442" height="72" alt="image" src="https://github.com/user-attachments/assets/742dd4c3-3c5c-4944-8856-4e1317b9e0f3" />
+
+
 # PathMaster X Roadmap  
-**Version 1.3.0.0 (Preliminary)**  
+**Version 1.3.0.0**  
 **Timeline: End Q4 2025**  
 
 ---
@@ -124,7 +128,11 @@
 
 ---
 
-# Future Development (Timeline: TBD)  
+# Future Development
+**Timeline: (TBD)**  
+
+---
+
 <details>
 <summary>Click to expand</summary>
 
