@@ -16,7 +16,7 @@
 
 <p>The following are minimum computer system requirements to effectively operate a PVA Dispensing/Coating System. &nbsp;Systems that do not meet these minimum requirements may not work properly with the Dispensing System software package(s).</p>
 
-### PC (Windows 11 LTSC)
+### PC (Windows 11 LTSC IOT)
 <ul>
 	<li>Intel&reg; Core i7 processor 12th Gen or equivalent</li>
 	<li>32 Gigabyte of RAM</li>
@@ -30,7 +30,7 @@
 	<li>Mouse extension cable, 6&#39;</li>
 </ul>
 
-### PC (Windows 10 LTSC)
+### PC (Windows 10 LTSC IOT)
 <ul>
 	<li>Intel&reg; Core i7 processor 12th Gen or equivalent</li>
 	<li>32 Gigabyte of RAM</li>
