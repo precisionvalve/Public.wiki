@@ -30,19 +30,6 @@
 	<li>Mouse extension cable, 6&#39;</li>
 </ul>
 
-### PC (Windows 10 LTSC IOT)
-<ul>
-	<li>Intel&reg; Core i7 processor 12th Gen or equivalent</li>
-	<li>32 Gigabyte of RAM</li>
-	<li>256 Gigabyte hard drive (SSD Recommended)</li>
-	<li>(2) Ethernet ports
-        <li>(1) RS232 serial communications port</li>
-        <li>Display Port or HDMI video support</li>
-        <li>15&#39; monitor cable</li>
-	<li>Keyboard with Integrated Mouse, USB</li>
-	<li>Keyboard extension cable, 6&#39;</li>
-	<li>Mouse extension cable, 6&#39;</li>
-</ul>
 
 ### PC - Offline Programming
 The following versions of Windows can be used for PCs that are dedicated to Offline Programming.
