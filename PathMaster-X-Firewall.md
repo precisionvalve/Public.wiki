@@ -48,6 +48,4 @@ For stateless filtering, customer IT should verify the PMX PC's operating-system
 
 These rules cover **only the Galil and Beckhoff connections listed above**. Cameras, Hermes interfaces, remote support, and other Ethernet devices or services may require additional rules depending on their configuration and communication protocols. In particular, any service for which PMX **listens** for incoming connections requires an inbound rule on its configured listening port.
 
-## Troubleshooting
 
-A blocked connection can prevent PMX from communicating with a device, but a machine motion or position error does not by itself establish that a firewall is responsible. Check device connectivity and PMX/device logs at the time of the error before attributing it to firewall settings.
