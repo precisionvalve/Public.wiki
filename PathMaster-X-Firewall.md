@@ -1,4 +1,4 @@
-# PMX Firewall Requirements
+# PMX Firewall Guidelines
 
 ## Overview
 
