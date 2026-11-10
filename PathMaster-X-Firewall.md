@@ -69,8 +69,3 @@ For stateless filtering, customer IT should verify the PMX PC's operating-system
 The controller rules and the GigE Vision camera guidance above address the device types discussed here. Hermes interfaces, remote support, and additional Ethernet devices or services may require their own rules depending on configuration. In particular, any service for which PMX **listens** for incoming connections requires an inbound rule on its configured listening port.
 
 
-## Reference Information
-
-- [Teledyne Vision Solutions — Getting Started with Matrox Imaging Library](https://www.teledynevisionsolutions.com/en-gb/support/support-center/application-note/iis/getting-started-with-matrox-imaging-library/) — GigE Vision setup and Matrox filter driver.
-- [The Imaging Source — GigE Vision Ports](https://www.theimagingsource.com/en-us/support/knowledge-base/gigevision-ports/) — standard UDP control port and dynamically assigned host ports.
-- [Basler — Interfacing GigE Vision Cameras with Matrox MIL (PDF)](https://www2.baslerweb.com/media/downloads/documents/application_notes/AW00064805000_Interfacing_GigE_USB3_Cameras_with_Matrox_MIL.pdf) — camera firewall considerations.
